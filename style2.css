@@ -1,0 +1,75 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+nav{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    width: 100%;
+    height: 4rem;
+    border-bottom: 1px solid black;
+    gap: 2rem;
+    z-index: 5;
+}
+#lens{
+    width: 3rem;
+    height: auto;
+}
+#adv{
+    height: auto;
+    width: 10rem;
+}
+#screen{
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#goo{
+    width: 20rem;
+}
+#main{
+    width: 80%;
+    height: 100hv;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+#search-bar{
+    width: min(95%, 30rem);
+    height: 2.9rem;
+    padding: 1.2rem;
+    border-radius: 100rem;
+}
+#btns{
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+}
+.btn{
+    background-color: aliceblue;
+    padding: 0.5rem;
+    font-size: 1rem;
+    border-radius: 10px;
+}
+.btn:hover{
+    background-color: rgb(162, 165, 168);
+}
+@media (max-width: 600px) {
+  #btns {
+    flex-direction: column;
+    width: 60%;
+  }
+  .btn {
+    width: 100%;
+  }
+}
