@@ -14,7 +14,7 @@ nav{
     height: 4rem;
     border-bottom: 1px solid black;
     gap: 2rem;
-    z-index: 2;
+    z-index: 5;
 }
 #lens{
     width: 2rem;
@@ -34,8 +34,9 @@ nav{
     width: 20rem;
 }
 #main{
+    z-index: 1;
     width: 80%;
-    height: 100hv;
+    height: 80vh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -43,7 +44,7 @@ nav{
     gap: 1.5rem;
 }
 #search-bar{
-    width: min(95%, 30rem);
+    width: min(95%, 27rem);
     height: 2.9rem;
     padding: 1.2rem;
     border-radius: 100rem;
@@ -74,6 +75,73 @@ nav{
 }
 .btn:hover{
     background-color: rgb(162, 165, 168);
+}
+#google{
+    margin-right: 2rem;
+    height: auto;
+    width: 3rem;
+}
+#screen_adv{
+    margin-top: 2rem;
+    margin-left: 3rem;
+    height: 85vh;
+}
+.table_component {
+    overflow: auto;
+    width: 80%;
+}
+
+.table_component table {
+    border: 1px none #ffffff;
+    height: 100%;
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    border-spacing: 1px;
+    text-align: left;
+}
+
+.table_component caption {
+    caption-side: top;
+    text-align: left;
+}
+
+.table_component th {
+    border: 1px none #ffffff;
+    background-color: #ffffff;
+    color: #000000;
+    padding: 5px;
+}
+
+.table_component td {
+    border: 1px none #ffffff;
+    background-color: #ffffff;
+    color: #000000;
+    padding: 5px;
+}
+.inp{
+    padding: 0.3rem;
+    width: 100%;
+}
+.submit-container{
+    margin-top: 2rem;
+    display: flex;
+    width: 80%;
+    justify-content: center;
+}
+#submit{
+    background-color: blue;
+    color: white;
+    font-size: 1rem;
+    padding: 0.5rem;
+}
+@media (max-width: 1055px){
+    .hid{
+    display: none;
+}  
+.inp{
+    width: 100%;
+}
 }
 
 @media (max-width: 600px) {
